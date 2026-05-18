@@ -1,0 +1,259 @@
+/* Welcome */
+.welcome-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.welcome-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1b4332;
+    margin: 0 0 0.2rem;
+}
+
+.welcome-sub {
+    color: #6b7280;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.welcome-stats {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.stat-chip {
+    background: #d8f3dc;
+    color: #1b4332;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+.stat-chip.urgent {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* Sections */
+.dash-section {
+    margin-bottom: 1.25rem;
+}
+
+/* Pet Cards */
+.pet-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.pet-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(27, 67, 50, 0.1);
+}
+
+.pet-icon {
+    font-size: 2.2rem;
+    width: 52px;
+    height: 52px;
+    background: #f0faf4;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pet-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1b4332;
+}
+
+.pet-meta {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin: 2px 0;
+}
+
+.pet-visit {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+/* List Rows */
+.list-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0faf4;
+}
+
+.list-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.urgent-row {
+    background: #fff7f7;
+    margin: 0 -1.4rem;
+    padding: 10px 1.4rem;
+    border-left: 3px solid #ef4444;
+}
+
+.row-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.row-sub {
+    font-size: 0.78rem;
+    color: #6b7280;
+    margin-top: 2px;
+}
+
+/* Badges */
+.badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.badge-red {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.badge-green {
+    background: #d8f3dc;
+    color: #1b4332;
+}
+
+.badge-blue {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+/* Appointments */
+.appt-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0faf4;
+}
+
+.appt-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.appt-date-box {
+    width: 44px;
+    height: 44px;
+    background: #d8f3dc;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.appt-day {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1b4332;
+    line-height: 1;
+}
+
+.appt-month {
+    font-size: 0.6rem;
+    color: #2d6a4f;
+    text-transform: uppercase;
+}
+
+/* Notes */
+.note-row {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0faf4;
+}
+
+.note-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.note-pet {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #52b788;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 4px;
+}
+
+.note-text {
+    font-size: 0.875rem;
+    color: #374151;
+    margin: 0 0 4px;
+    line-height: 1.4;
+}
+
+.note-date {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+/* Notifications */
+.notif-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.notif-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.notif-warning {
+    background: #fef3c7;
+    color: #92400e;
+    border-left: 3px solid #f59e0b;
+}
+
+.notif-info {
+    background: #eff6ff;
+    color: #1e40af;
+    border-left: 3px solid #3b82f6;
+}
+
+.notif-success {
+    background: #d8f3dc;
+    color: #1b4332;
+    border-left: 3px solid #52b788;
+}
+
+.notif-icon {
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
